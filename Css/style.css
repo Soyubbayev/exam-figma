@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+.container{
+  width: 100%;
+  max-width: 250px;
+  display: flex;
+}
+.sidebar{
+  width: 100%;
+  height: 1064px;
+  background-color: antiquewhite;
+  padding: 32px 16px;
+}
+.sidebar__header__title{
+font-family: "Plus Jakarta Sans", sans-serif;
+}
+.header__nav{
+  margin-top: 100px;
+}
+.nav__links{
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+.nav__links--link{
+  font-weight: 400;
+  font-size: 14px;
+  color: #766057;
+  padding: 10px 20px;
+}
+.ul__links--li{
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 5px;
+}
+.second{
+  background-color: #fff;
+}
+.ul__links--li i{
+color: #766057;
+font-size: 20px;
+}
+.sidebar__text{
+  margin-top: 400px;
+}
+.sidebar__text--btn{
+  padding: 10px 60px;
+  border-radius: 20px;
+  background-color: #9352533c;
+  border: none;
+  color: #fff;
+  margin-bottom: 30px;
+}
+.fa-circle-question{
+  color: #766057;
+}
+.sidebar__text--span{
+  color: #766057;
+}
+main{
+ width: 100%;
+ height: 1064px;
+ max-width: 900px;
+ padding: 14px 48px;
+}
+form{
+  width: 384px;
+  height: 52px;
+  display: flex;
+  background-color: antiquewhite;
+  align-items: center;
+  border-radius: 20px;
+  text-indent: 5px;
+}
+.input{
+display: flex;
+gap: 20px;
+}
+.input__text{
+  outline: none;
+  background-color: antiquewhite;
+  border: none;
+}
+.fa-magnifying-glass{
+  color: #766057;
+}
+.hero{
+  width: 608px;
+  height: 320px;
+  display: flex;
+  padding: 30px 0px;
+}
+.hero__text{
+  height: 320px;
+  padding: 20px 20px;
+  background-color: antiquewhite;
+}
+.hero__text--header{
+  display: flex;
+  justify-content: space-between;
+}
+ .text__header--btn{
+  padding: 8px 30px;
+  border-radius: 20px;
+  border: none;
+  background-color: #632B2D;
+  color: #fff;
+ }
+ .hero__text--subtitle{
+  margin-top: 30px;
+  display: flex;
+  gap: 30px ;
+  color: #632B2D;
+ }
+.hero__text--btn{
+  margin-top: 50px;
+  padding: 15px 50px;
+  border-radius: 30px;
+  border: none;
+  background-color: #632B2D;
+  color: #fff;
+}
+.calories{
+ width: 608px;
+ height: 79px;
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.calories__card{
+  width: 150px;
+  height: 79px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.calories__card:first-child{
+  background-color: antiquewhite;
+}
+.calories__card:nth-child(2){
+background-color: greenyellow;
+}
+.calories__card:nth-child(3){
+background-color:#FADCD2;
+}
+.calories__card:last-child{
+  background-color: antiquewhite;
+}
+.wrapper{
+  margin-top: 80px;
+  width: 608px;
+  height: 364px;
+}
+.wrapper__text{
+  display: flex;
+  justify-content: space-between;
+}
+.wrapper__btns--btn{
+  padding: 10px 20px;
+  border: none;
+  background-color: antiquewhite;
+  border-radius: 20px;
+}
